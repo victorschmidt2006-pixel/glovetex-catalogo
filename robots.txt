@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://victorschmidt2006-pixel.github.io/glovetex-catalogo/sitemap.xml

@@ -93,7 +93,7 @@ body.edit .ed{display:block}
 #glx-contato.min{width:auto;padding:0;background:none;box-shadow:none;border:0}
 #glx-contato.min>*:not(.wa):not(.lista){display:none}#glx-contato.min .lista{margin:0 0 8px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}#glx-contato.min .wa{margin:0;border-radius:999px;padding:13px 18px;box-shadow:0 8px 24px rgba(0,0,0,.35)}#glx-contato.min .wa span i{display:none}
 #glx-contato .lista{display:flex;width:100%;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:10px 12px;margin-top:7px;background:#F47B20;color:#1B1203;font:700 15px Barlow,system-ui,sans-serif;cursor:pointer}
-#glx-contato .lista[hidden]{display:none!important}#glx-contato .lista b{background:#1B1203;color:#fff;border-radius:999px;padding:1px 8px;font-size:13px}
+#glx-contato .lista svg{width:20px;height:20px;flex:none}#glx-contato .lista[hidden]{display:none!important}#glx-contato .lista b{background:#1B1203;color:#fff;border-radius:999px;padding:1px 8px;font-size:13px}
 .card .glx-add{display:block;width:100%;margin-top:10px;padding:8px 10px;border-radius:9px;border:1.5px solid #F47B20;background:transparent;color:#F47B20;font:700 14px Barlow,system-ui,sans-serif;cursor:pointer}
 .card .glx-add.on{background:#F47B20;color:#1B1203}
 .glx-add-det{background:#F47B20!important;color:#1B1203!important;border-color:#F47B20!important}
@@ -105,7 +105,7 @@ body.edit .ed{display:block}
 #glx-lista ul{list-style:none;margin:0;padding:0}#glx-lista li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #E3E7EE;font-size:15px}
 #glx-lista li small{color:#566176}.glx-q{display:flex;align-items:center;gap:4px;flex:none}
 .glx-q button{width:32px;height:32px;border-radius:8px;border:1px solid #D5DBE5;background:#F3F5F9;font-size:18px;cursor:pointer;color:#12203B}.glx-q input{width:54px;height:32px;text-align:center;border:1px solid #D5DBE5;border-radius:8px;font:600 15px Barlow,system-ui,sans-serif}
-.glx-q .glx-tira{background:none;border:0;font-size:16px}
+.glx-q .glx-tira{background:none;border:0;color:#9AA3B5;display:flex;align-items:center;justify-content:center}.glx-q .glx-tira:hover{color:#C8322B}.glx-q .glx-tira svg{width:19px;height:19px;pointer-events:none}
 #glx-lista .glx-nome{display:block;margin:12px 0 4px;font-size:14px;color:#566176}#glx-lista .glx-nome input{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:9px 10px;border:1px solid #D5DBE5;border-radius:9px;font:15px Barlow,system-ui,sans-serif}
 #glx-lista .glx-envia{display:block;text-align:center;margin-top:12px;background:#25D366;color:#06341a;text-decoration:none;font-weight:800;padding:12px;border-radius:10px;font-size:16px}
 #glx-lista input{background:#fff!important;color:#12203B!important;-webkit-text-fill-color:#12203B}
@@ -589,7 +589,7 @@ render();
 </script>
 
 
-<aside id="glx-contato" aria-label="Fale com a Glovetex"><button type="button" class="x" title="Diminuir" aria-label="Diminuir">×</button><b class="t">Faça seu orçamento já!</b><small>Fale direto com a Glovetex</small><button type="button" id="glx-lista-bt" class="lista" hidden>🧾 Minha lista <b>0</b></button><a class="wa" href="https://wa.me/5547996042246?text=Ol%C3%A1%2C%20Glovetex!%20Vi%20o%20cat%C3%A1logo%20online%20e%20quero%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1-.5-2-1.5-2.5-2.5l.9-1-1-2z" fill="currentColor"/></svg><span>Chamar no WhatsApp<i>+55 47 99604-2246</i></span></a><a class="ig" href="https://www.instagram.com/glovetex.oficial/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>Siga no Instagram<i>@glovetex.oficial</i></span></a></aside><script>(function(){var c=document.getElementById('glx-contato');if(!c)return;try{if(sessionStorage.getItem('glxContatoMin'))c.classList.add('min')}catch(e){}c.querySelector('button.x').onclick=function(){c.classList.add('min');try{sessionStorage.setItem('glxContatoMin','1')}catch(e){}};})();</script><script id="glx-so-link">/* SÓ NO LINK: lista de interesse + contador de visitas (veja catalogo-online.js) */(function scriptSoDoLink(cfg) {
+<aside id="glx-contato" aria-label="Fale com a Glovetex"><button type="button" class="x" title="Diminuir" aria-label="Diminuir">×</button><b class="t">Faça seu orçamento já!</b><small>Fale direto com a Glovetex</small><button type="button" id="glx-lista-bt" class="lista" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 3.5h6v3H9z" fill="currentColor"/><path d="M9 11h6M9 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Minha lista <b>0</b></button><a class="wa" href="https://wa.me/5547996042246?text=Ol%C3%A1%2C%20Glovetex!%20Vi%20o%20cat%C3%A1logo%20online%20e%20quero%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1-.5-2-1.5-2.5-2.5l.9-1-1-2z" fill="currentColor"/></svg><span>Chamar no WhatsApp<i>+55 47 99604-2246</i></span></a><a class="ig" href="https://www.instagram.com/glovetex.oficial/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>Siga no Instagram<i>@glovetex.oficial</i></span></a></aside><script>(function(){var c=document.getElementById('glx-contato');if(!c)return;try{if(sessionStorage.getItem('glxContatoMin'))c.classList.add('min')}catch(e){}c.querySelector('button.x').onclick=function(){c.classList.add('min');try{sessionStorage.setItem('glxContatoMin','1')}catch(e){}};})();</script><script id="glx-so-link">/* SÓ NO LINK: lista de interesse + contador de visitas e cliques (veja catalogo-online.js) */(function scriptSoDoLink(cfg) {
   var CH = 'glxListaInteresse';
   var dados = {}; try { dados = JSON.parse(document.getElementById('data').textContent); } catch (e) {}
   var prods = {}; (dados.prods || []).forEach(function (p) { prods[p.uid] = p; });
@@ -597,14 +597,22 @@ render();
   var noSite = /\.github\.io$/i.test(location.hostname);
   function conta(chave) { if (!noSite) return; try { fetch(cfg.base + '/hit/' + cfg.ns + '/' + chave, { mode: 'cors', keepalive: true }).catch(function () {}); } catch (e) {} }
   function diaBR() { return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10).replace(/-/g, ''); }
-  try { if (!sessionStorage.getItem('glxVisitou')) { sessionStorage.setItem('glxVisitou', '1'); conta('visitas'); conta('dia-' + diaBR()); } } catch (e) {}
-  document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href*="wa.me/"]'); if (a && !a.hasAttribute('data-lista-envia')) conta('whatsapp'); }, true);
+  function horaBR() { return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 13).replace(/[-T]/g, ''); } // AAAAMMDDHH (Brasília)
+  function clique() { conta('cliques'); conta('cliques-' + horaBR()); }
+  try { if (!sessionStorage.getItem('glxVisitou')) { sessionStorage.setItem('glxVisitou', '1'); conta('visitas'); conta('dia-' + diaBR()); conta('hora-' + horaBR()); } } catch (e) {}
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    var a = e.target.closest('a[href*="wa.me/"]'); if (a && !a.hasAttribute('data-lista-envia')) { conta('whatsapp'); clique(); return; }
+    if (e.target.closest('a[href*="instagram.com"]')) { conta('instagram'); clique(); return; }
+    if (e.target.closest('.glx-add, .glx-add-det')) return; // contado em alterna()
+    var c = e.target.closest('#m [data-open]'); if (c && prods[c.getAttribute('data-open')]) { conta('abriu'); conta('p-' + c.getAttribute('data-open')); clique(); }
+  }, true);
   // ---------- lista de interesse ----------
   function ler() { try { var l = JSON.parse(localStorage.getItem(CH) || '{}'); Object.keys(l).forEach(function (u) { if (!prods[u]) delete l[u]; }); return l; } catch (e) { return {}; } }
   function gravar(l) { try { localStorage.setItem(CH, JSON.stringify(l)); } catch (e) {} atualizar(); }
   function qtd() { return Object.keys(ler()).length; }
   function aviso(t) { var d = document.createElement('div'); d.className = 'glx-toast'; d.textContent = t; document.body.appendChild(d); setTimeout(function () { d.classList.add('sai'); }, 1400); setTimeout(function () { d.remove(); }, 1900); }
-  function alterna(uid) { var l = ler(); if (l[uid]) { delete l[uid]; gravar(l); aviso('Tirado da lista'); } else { l[uid] = 1; gravar(l); aviso('✓ Adicionado à lista'); } }
+  function alterna(uid) { var l = ler(); if (l[uid]) { delete l[uid]; gravar(l); aviso('Tirado da lista'); } else { l[uid] = 1; gravar(l); aviso('✓ Adicionado à lista'); conta('l-' + uid); clique(); } }
   function botaoCard(uid, na) { return na ? '✓ Na lista' : '＋ Lista'; }
   function enfeitaCards() {
     var l = ler();
@@ -641,7 +649,7 @@ render();
     var nome = ''; try { nome = localStorage.getItem('glxListaNome') || ''; } catch (e) {}
     painel.innerHTML = '<div class="glx-lp"><div class="glx-lt"><b>Minha lista de orçamento</b><button type="button" data-fecha aria-label="Fechar">×</button></div>' +
       (uids.length ? '<p class="glx-ld">Ajuste as quantidades e envie pelo WhatsApp. A Glovetex responde com o orçamento.</p><ul>' + uids.map(function (u) {
-        var p = prods[u]; return '<li><span>' + esc(p.n) + (p.c ? ' <small>cód. ' + esc(p.c) + '</small>' : '') + '</span><div class="glx-q"><button type="button" data-menos="' + u + '">−</button><input type="number" min="1" inputmode="numeric" data-q="' + u + '" value="' + l[u] + '"><button type="button" data-mais="' + u + '">+</button><button type="button" class="glx-tira" data-tira="' + u + '" aria-label="Tirar">🗑</button></div></li>';
+        var p = prods[u]; return '<li><span>' + esc(p.n) + (p.c ? ' <small>cód. ' + esc(p.c) + '</small>' : '') + '</span><div class="glx-q"><button type="button" data-menos="' + u + '">−</button><input type="number" min="1" inputmode="numeric" data-q="' + u + '" value="' + l[u] + '"><button type="button" data-mais="' + u + '">+</button><button type="button" class="glx-tira" data-tira="' + u + '" aria-label="Tirar" title="Tirar da lista">' + cfg.icoLixo + '</button></div></li>';
       }).join('') + '</ul><label class="glx-nome">Seu nome / empresa (opcional)<input type="text" data-nome value="' + esc(nome) + '"></label>' +
         '<a class="glx-envia" data-lista-envia target="_blank" rel="noopener" href="#">Enviar lista pelo WhatsApp</a><button type="button" class="glx-limpa" data-limpa>Limpar lista</button>'
         : '<p class="glx-ld">Sua lista está vazia. Toque em <b>＋ Lista</b> nos produtos para montar seu pedido de orçamento.</p>') + '</div>';
@@ -660,7 +668,7 @@ render();
     else if ((u = t.getAttribute('data-menos'))) { l[u] = Math.max(1, (+l[u] || 1) - 1); gravar(l); }
     else if ((u = t.getAttribute('data-tira'))) { delete l[u]; gravar(l); }
     else if (t.hasAttribute('data-limpa')) { if (confirm('Limpar toda a lista?')) gravar({}); }
-    else if (t.hasAttribute('data-lista-envia')) { atualizaLink(); conta('listas'); }
+    else if (t.hasAttribute('data-lista-envia')) { atualizaLink(); conta('listas'); clique(); }
   });
   painel.addEventListener('input', function (e) {
     var t = e.target, u = t.getAttribute('data-q');
@@ -669,4 +677,4 @@ render();
   });
   if (btLista) btLista.addEventListener('click', function () { desenha(); painel.hidden = false; });
   atualizar();
-})({"base":"https://abacus.jasoncameron.dev","ns":"glovetex-catalogo-vs26","whats":"5547996042246"});</script></body></html>
+})({"base":"https://abacus.jasoncameron.dev","ns":"glovetex-catalogo-vs26","whats":"5547996042246","icoLixo":"<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M10 3.5h4M6.5 7l1 13h9l1-13M10 11v6M14 11v6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"});</script></body></html>

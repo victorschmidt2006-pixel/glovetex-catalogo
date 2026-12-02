@@ -96,6 +96,10 @@ body.edit .ed{display:block}
 #glx-contato .lista svg{width:20px;height:20px;flex:none}#glx-contato .lista[hidden]{display:none!important}#glx-contato .lista b{background:#1B1203;color:#fff;border-radius:999px;padding:1px 8px;font-size:13px}
 .card .glx-add{display:block;width:100%;margin-top:10px;padding:8px 10px;border-radius:9px;border:1.5px solid #F47B20;background:transparent;color:#F47B20;font:700 14px Barlow,system-ui,sans-serif;cursor:pointer}
 .card .glx-add.on{background:#F47B20;color:#1B1203}
+#m .card[data-open]{position:relative}
+.glx-selo{position:absolute;top:10px;right:10px;z-index:3;padding:5px 11px;border-radius:999px;font:800 12px/1 Barlow,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.3);pointer-events:none}
+.glx-selo.novo{background:#12307A;border:2px solid #F47B20}.glx-selo.promo{background:#D7262E;border:2px solid #fff}
+.glx-selo-det{position:static;display:inline-block;margin:2px 0 8px;box-shadow:none}
 .glx-add-det{background:#F47B20!important;color:#1B1203!important;border-color:#F47B20!important}
 .glx-toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:#12307A;color:#fff;padding:10px 18px;border-radius:999px;font:600 15px Barlow,system-ui,sans-serif;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:opacity .4s}.glx-toast.sai{opacity:0}
 #glx-lista{position:fixed;inset:0;z-index:55;background:rgba(5,10,25,.55);display:flex;align-items:flex-end;justify-content:flex-end;padding:16px}#glx-lista[hidden]{display:none}
@@ -618,6 +622,7 @@ render();
     var l = ler();
     document.querySelectorAll('#m .card[data-open]').forEach(function (c) {
       var uid = c.getAttribute('data-open'), b = c.querySelector('.glx-add');
+      var sl = (cfg.selos || {})[uid]; if (sl && !c.querySelector('.glx-selo')) { var e = document.createElement('span'); e.className = 'glx-selo ' + sl; e.textContent = sl === 'promo' ? 'Promoção' : 'Novidade'; c.appendChild(e); }
       if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'glx-add'; b.setAttribute('data-uid', uid); (c.querySelector('.bd') || c).appendChild(b); }
       b.textContent = botaoCard(uid, !!l[uid]); b.classList.toggle('on', !!l[uid]);
     });
@@ -626,6 +631,9 @@ render();
       var bd = dact.querySelector('.glx-add-det');
       if (!bd) { bd = document.createElement('button'); bd.type = 'button'; bd.className = 'btn glx-add-det'; dact.insertBefore(bd, dact.firstChild); }
       bd.setAttribute('data-uid', ultimoUid); bd.textContent = l[ultimoUid] ? '✓ Na lista de orçamento' : '＋ Adicionar à lista de orçamento';
+      var sd = (cfg.selos || {})[ultimoUid], ex = document.querySelector('#ovbox .glx-selo-det'), h3 = document.querySelector('#ovbox .dinfo h3');
+      if (sd && !ex) { ex = document.createElement('span'); if (h3) h3.parentNode.insertBefore(ex, h3); else dact.appendChild(ex); }
+      if (ex) { if (sd) { ex.className = 'glx-selo glx-selo-det ' + sd; ex.textContent = sd === 'promo' ? 'Promoção' : 'Novidade'; } else ex.remove(); }
     }
   }
   var ultimoUid = null;
@@ -677,4 +685,4 @@ render();
   });
   if (btLista) btLista.addEventListener('click', function () { desenha(); painel.hidden = false; });
   atualizar();
-})({"base":"https://abacus.jasoncameron.dev","ns":"glovetex-catalogo-vs26","whats":"5547996042246","icoLixo":"<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M10 3.5h4M6.5 7l1 13h9l1-13M10 11v6M14 11v6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"});</script></body></html>
+})({"base":"https://abacus.jasoncameron.dev","ns":"glovetex-catalogo-vs26","whats":"5547996042246","icoLixo":"<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M10 3.5h4M6.5 7l1 13h9l1-13M10 11v6M14 11v6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>","selos":{}});</script></body></html>

@@ -89,9 +89,29 @@ body.edit .ed{display:block}
 #glx-contato .ig{background:rgba(255,255,255,.12);color:#fff}
 #glx-contato a:hover{filter:brightness(1.08)}
 #glx-contato a span{display:flex;flex-direction:column;line-height:1.15}#glx-contato a span i{font-style:normal;font-weight:500;font-size:12px;opacity:.8}
-#glx-contato button{position:absolute;top:8px;right:8px;background:none;border:0;color:#fff;opacity:.7;font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
+#glx-contato button.x{position:absolute;top:8px;right:8px;background:none;border:0;color:#fff;opacity:.7;font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
 #glx-contato.min{width:auto;padding:0;background:none;box-shadow:none;border:0}
-#glx-contato.min>*:not(.wa){display:none}#glx-contato.min .wa{margin:0;border-radius:999px;padding:13px 18px;box-shadow:0 8px 24px rgba(0,0,0,.35)}#glx-contato.min .wa span i{display:none}
+#glx-contato.min>*:not(.wa):not(.lista){display:none}#glx-contato.min .lista{margin:0 0 8px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}#glx-contato.min .wa{margin:0;border-radius:999px;padding:13px 18px;box-shadow:0 8px 24px rgba(0,0,0,.35)}#glx-contato.min .wa span i{display:none}
+#glx-contato .lista{display:flex;width:100%;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:10px 12px;margin-top:7px;background:#F47B20;color:#1B1203;font:700 15px Barlow,system-ui,sans-serif;cursor:pointer}
+#glx-contato .lista[hidden]{display:none!important}#glx-contato .lista b{background:#1B1203;color:#fff;border-radius:999px;padding:1px 8px;font-size:13px}
+.card .glx-add{display:block;width:100%;margin-top:10px;padding:8px 10px;border-radius:9px;border:1.5px solid #F47B20;background:transparent;color:#F47B20;font:700 14px Barlow,system-ui,sans-serif;cursor:pointer}
+.card .glx-add.on{background:#F47B20;color:#1B1203}
+.glx-add-det{background:#F47B20!important;color:#1B1203!important;border-color:#F47B20!important}
+.glx-toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:#12307A;color:#fff;padding:10px 18px;border-radius:999px;font:600 15px Barlow,system-ui,sans-serif;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:opacity .4s}.glx-toast.sai{opacity:0}
+#glx-lista{position:fixed;inset:0;z-index:55;background:rgba(5,10,25,.55);display:flex;align-items:flex-end;justify-content:flex-end;padding:16px}#glx-lista[hidden]{display:none}
+#glx-lista .glx-lp{background:#fff;color:#12203B;width:min(440px,100%);max-height:85vh;overflow:auto;border-radius:16px;padding:16px;border-top:4px solid #F47B20;font-family:Barlow,system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+#glx-lista .glx-lt{display:flex;align-items:center;justify-content:space-between;font-size:19px}#glx-lista .glx-lt button{border:0;background:none;font-size:26px;cursor:pointer;color:#566176}
+#glx-lista .glx-ld{color:#566176;margin:6px 0 10px;font-size:14px}
+#glx-lista ul{list-style:none;margin:0;padding:0}#glx-lista li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #E3E7EE;font-size:15px}
+#glx-lista li small{color:#566176}.glx-q{display:flex;align-items:center;gap:4px;flex:none}
+.glx-q button{width:32px;height:32px;border-radius:8px;border:1px solid #D5DBE5;background:#F3F5F9;font-size:18px;cursor:pointer;color:#12203B}.glx-q input{width:54px;height:32px;text-align:center;border:1px solid #D5DBE5;border-radius:8px;font:600 15px Barlow,system-ui,sans-serif}
+.glx-q .glx-tira{background:none;border:0;font-size:16px}
+#glx-lista .glx-nome{display:block;margin:12px 0 4px;font-size:14px;color:#566176}#glx-lista .glx-nome input{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:9px 10px;border:1px solid #D5DBE5;border-radius:9px;font:15px Barlow,system-ui,sans-serif}
+#glx-lista .glx-envia{display:block;text-align:center;margin-top:12px;background:#25D366;color:#06341a;text-decoration:none;font-weight:800;padding:12px;border-radius:10px;font-size:16px}
+#glx-lista input{background:#fff!important;color:#12203B!important;-webkit-text-fill-color:#12203B}
+#glx-lista .glx-limpa{display:block;margin:10px auto 0;border:0;background:none;color:#566176;text-decoration:underline;cursor:pointer;font-size:13px}
+@media (max-width:600px){#glx-contato .lista{grid-column:1/-1}#glx-lista{padding:0}#glx-lista .glx-lp{width:100%;border-radius:16px 16px 0 0;max-height:88vh}}
+@media print{#glx-lista,.glx-add,.glx-add-det,.glx-toast{display:none!important}}
 @media (max-width:600px){#glx-contato{left:10px;right:10px;bottom:10px;width:auto;padding:10px 10px 10px;display:grid;grid-template-columns:1fr 1fr;gap:0 8px}#glx-contato b.t{grid-column:1/-1;font-size:16px;margin-bottom:2px}#glx-contato small{display:none}#glx-contato a{font-size:14px;padding:9px 10px;margin-top:6px}#glx-contato a span i{display:none}#glx-contato.min{left:auto;display:block}}
 @media print{#glx-contato{display:none!important}}
 </style></head>
@@ -569,4 +589,84 @@ render();
 </script>
 
 
-<aside id="glx-contato" aria-label="Fale com a Glovetex"><button type="button" title="Diminuir" aria-label="Diminuir">×</button><b class="t">Faça seu orçamento já!</b><small>Fale direto com a Glovetex</small><a class="wa" href="https://wa.me/5547996042246?text=Ol%C3%A1%2C%20Glovetex!%20Vi%20o%20cat%C3%A1logo%20online%20e%20quero%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1-.5-2-1.5-2.5-2.5l.9-1-1-2z" fill="currentColor"/></svg><span>Chamar no WhatsApp<i>+55 47 99604-2246</i></span></a><a class="ig" href="https://www.instagram.com/glovetex.oficial/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>Siga no Instagram<i>@glovetex.oficial</i></span></a></aside><script>(function(){var c=document.getElementById('glx-contato');if(!c)return;try{if(sessionStorage.getItem('glxContatoMin'))c.classList.add('min')}catch(e){}c.querySelector('button').onclick=function(){c.classList.add('min');try{sessionStorage.setItem('glxContatoMin','1')}catch(e){}};})();</script></body></html>
+<aside id="glx-contato" aria-label="Fale com a Glovetex"><button type="button" class="x" title="Diminuir" aria-label="Diminuir">×</button><b class="t">Faça seu orçamento já!</b><small>Fale direto com a Glovetex</small><button type="button" id="glx-lista-bt" class="lista" hidden>🧾 Minha lista <b>0</b></button><a class="wa" href="https://wa.me/5547996042246?text=Ol%C3%A1%2C%20Glovetex!%20Vi%20o%20cat%C3%A1logo%20online%20e%20quero%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1-.5-2-1.5-2.5-2.5l.9-1-1-2z" fill="currentColor"/></svg><span>Chamar no WhatsApp<i>+55 47 99604-2246</i></span></a><a class="ig" href="https://www.instagram.com/glovetex.oficial/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>Siga no Instagram<i>@glovetex.oficial</i></span></a></aside><script>(function(){var c=document.getElementById('glx-contato');if(!c)return;try{if(sessionStorage.getItem('glxContatoMin'))c.classList.add('min')}catch(e){}c.querySelector('button.x').onclick=function(){c.classList.add('min');try{sessionStorage.setItem('glxContatoMin','1')}catch(e){}};})();</script><script id="glx-so-link">/* SÓ NO LINK: lista de interesse + contador de visitas (veja catalogo-online.js) */(function scriptSoDoLink(cfg) {
+  var CH = 'glxListaInteresse';
+  var dados = {}; try { dados = JSON.parse(document.getElementById('data').textContent); } catch (e) {}
+  var prods = {}; (dados.prods || []).forEach(function (p) { prods[p.uid] = p; });
+  // ---------- contador (só no endereço publicado) ----------
+  var noSite = /\.github\.io$/i.test(location.hostname);
+  function conta(chave) { if (!noSite) return; try { fetch(cfg.base + '/hit/' + cfg.ns + '/' + chave, { mode: 'cors', keepalive: true }).catch(function () {}); } catch (e) {} }
+  function diaBR() { return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10).replace(/-/g, ''); }
+  try { if (!sessionStorage.getItem('glxVisitou')) { sessionStorage.setItem('glxVisitou', '1'); conta('visitas'); conta('dia-' + diaBR()); } } catch (e) {}
+  document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href*="wa.me/"]'); if (a && !a.hasAttribute('data-lista-envia')) conta('whatsapp'); }, true);
+  // ---------- lista de interesse ----------
+  function ler() { try { var l = JSON.parse(localStorage.getItem(CH) || '{}'); Object.keys(l).forEach(function (u) { if (!prods[u]) delete l[u]; }); return l; } catch (e) { return {}; } }
+  function gravar(l) { try { localStorage.setItem(CH, JSON.stringify(l)); } catch (e) {} atualizar(); }
+  function qtd() { return Object.keys(ler()).length; }
+  function aviso(t) { var d = document.createElement('div'); d.className = 'glx-toast'; d.textContent = t; document.body.appendChild(d); setTimeout(function () { d.classList.add('sai'); }, 1400); setTimeout(function () { d.remove(); }, 1900); }
+  function alterna(uid) { var l = ler(); if (l[uid]) { delete l[uid]; gravar(l); aviso('Tirado da lista'); } else { l[uid] = 1; gravar(l); aviso('✓ Adicionado à lista'); } }
+  function botaoCard(uid, na) { return na ? '✓ Na lista' : '＋ Lista'; }
+  function enfeitaCards() {
+    var l = ler();
+    document.querySelectorAll('#m .card[data-open]').forEach(function (c) {
+      var uid = c.getAttribute('data-open'), b = c.querySelector('.glx-add');
+      if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'glx-add'; b.setAttribute('data-uid', uid); (c.querySelector('.bd') || c).appendChild(b); }
+      b.textContent = botaoCard(uid, !!l[uid]); b.classList.toggle('on', !!l[uid]);
+    });
+    var dact = document.querySelector('#ovbox .dact');
+    if (dact && ultimoUid && prods[ultimoUid]) {
+      var bd = dact.querySelector('.glx-add-det');
+      if (!bd) { bd = document.createElement('button'); bd.type = 'button'; bd.className = 'btn glx-add-det'; dact.insertBefore(bd, dact.firstChild); }
+      bd.setAttribute('data-uid', ultimoUid); bd.textContent = l[ultimoUid] ? '✓ Na lista de orçamento' : '＋ Adicionar à lista de orçamento';
+    }
+  }
+  var ultimoUid = null;
+  document.addEventListener('click', function (e) {
+    var t = e.target; if (!t.closest) return;
+    var add = t.closest('.glx-add, .glx-add-det');
+    if (add) { e.preventDefault(); e.stopImmediatePropagation(); alterna(add.getAttribute('data-uid')); return; }
+    var card = t.closest('[data-open]'); if (card) ultimoUid = card.getAttribute('data-open');
+  }, true);
+  document.addEventListener('keydown', function (e) { var c = e.target && e.target.closest && e.target.closest('[data-open]'); if (c) ultimoUid = c.getAttribute('data-open'); }, true);
+  var agendado = false;
+  function agenda() { if (agendado) return; agendado = true; requestAnimationFrame(function () { agendado = false; enfeitaCards(); }); }
+  ['m', 'ovbox'].forEach(function (id) { var el = document.getElementById(id); if (el) new MutationObserver(agenda).observe(el, { childList: true, subtree: true }); });
+  // ---------- painel "Minha lista" ----------
+  var caixa = document.getElementById('glx-contato'), btLista = document.getElementById('glx-lista-bt');
+  function atualizar() { var n = qtd(); if (btLista) { btLista.hidden = !n; btLista.querySelector('b').textContent = n; } enfeitaCards(); if (painel && !painel.hidden) desenha(); }
+  var painel = document.createElement('div'); painel.id = 'glx-lista'; painel.hidden = true; document.body.appendChild(painel);
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function desenha() {
+    var l = ler(), uids = Object.keys(l);
+    var nome = ''; try { nome = localStorage.getItem('glxListaNome') || ''; } catch (e) {}
+    painel.innerHTML = '<div class="glx-lp"><div class="glx-lt"><b>Minha lista de orçamento</b><button type="button" data-fecha aria-label="Fechar">×</button></div>' +
+      (uids.length ? '<p class="glx-ld">Ajuste as quantidades e envie pelo WhatsApp. A Glovetex responde com o orçamento.</p><ul>' + uids.map(function (u) {
+        var p = prods[u]; return '<li><span>' + esc(p.n) + (p.c ? ' <small>cód. ' + esc(p.c) + '</small>' : '') + '</span><div class="glx-q"><button type="button" data-menos="' + u + '">−</button><input type="number" min="1" inputmode="numeric" data-q="' + u + '" value="' + l[u] + '"><button type="button" data-mais="' + u + '">+</button><button type="button" class="glx-tira" data-tira="' + u + '" aria-label="Tirar">🗑</button></div></li>';
+      }).join('') + '</ul><label class="glx-nome">Seu nome / empresa (opcional)<input type="text" data-nome value="' + esc(nome) + '"></label>' +
+        '<a class="glx-envia" data-lista-envia target="_blank" rel="noopener" href="#">Enviar lista pelo WhatsApp</a><button type="button" class="glx-limpa" data-limpa>Limpar lista</button>'
+        : '<p class="glx-ld">Sua lista está vazia. Toque em <b>＋ Lista</b> nos produtos para montar seu pedido de orçamento.</p>') + '</div>';
+    atualizaLink();
+  }
+  function texto() {
+    var l = ler(), linhas = Object.keys(l).map(function (u) { var p = prods[u]; return '• ' + l[u] + ' – ' + p.n + (p.c ? ' (cód. ' + p.c + ')' : ''); });
+    var nome = ''; try { nome = localStorage.getItem('glxListaNome') || ''; } catch (e) {}
+    return 'Olá, Glovetex! Vi o catálogo online e gostaria de um orçamento destes itens:\n\n' + linhas.join('\n') + (nome ? '\n\nNome/Empresa: ' + nome : '');
+  }
+  function atualizaLink() { var a = painel.querySelector('[data-lista-envia]'); if (a) a.href = 'https://wa.me/' + cfg.whats + '?text=' + encodeURIComponent(texto()); }
+  painel.addEventListener('click', function (e) {
+    var t = e.target, l = ler(), u;
+    if (t === painel || t.hasAttribute('data-fecha')) { painel.hidden = true; return; }
+    if ((u = t.getAttribute('data-mais'))) { l[u] = (+l[u] || 0) + 1; gravar(l); }
+    else if ((u = t.getAttribute('data-menos'))) { l[u] = Math.max(1, (+l[u] || 1) - 1); gravar(l); }
+    else if ((u = t.getAttribute('data-tira'))) { delete l[u]; gravar(l); }
+    else if (t.hasAttribute('data-limpa')) { if (confirm('Limpar toda a lista?')) gravar({}); }
+    else if (t.hasAttribute('data-lista-envia')) { atualizaLink(); conta('listas'); }
+  });
+  painel.addEventListener('input', function (e) {
+    var t = e.target, u = t.getAttribute('data-q');
+    if (u) { var l = ler(); var v = Math.max(1, Math.floor(+t.value || 1)); l[u] = v; try { localStorage.setItem(CH, JSON.stringify(l)); } catch (er) {} atualizaLink(); }
+    if (t.hasAttribute('data-nome')) { try { localStorage.setItem('glxListaNome', t.value); } catch (er) {} atualizaLink(); }
+  });
+  if (btLista) btLista.addEventListener('click', function () { desenha(); painel.hidden = false; });
+  atualizar();
+})({"base":"https://abacus.jasoncameron.dev","ns":"glovetex-catalogo-vs26","whats":"5547996042246"});</script></body></html>
